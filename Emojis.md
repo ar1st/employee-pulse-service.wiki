@@ -1,12 +1,21 @@
 ✨ NEW:
 
 🌟 NEW/IMPORTANT:
+
 ❌ REMOVE FILES:
+
 📁 MOVE FILES:
+
 🐛 BUG FIX:
+
 ✔️ MINOR FIX:
+
 🚀 IMPROVEMENT:
+
 📖 DOC:
+
 🤏 SMALL CHANGE:
+
 ⏪ ROLLBACK: 
+
 🧹 CLEANUP:
